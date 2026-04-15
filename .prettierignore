@@ -1,0 +1,26 @@
+# Dependencies
+node_modules
+
+# Production builds
+.next
+out
+build
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment files
+.env*
+
+# IDE/Editor files
+.vscode
+.idea
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
