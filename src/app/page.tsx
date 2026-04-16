@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import styles from './page.module.css'
 
 export default function Home() {
@@ -13,6 +14,11 @@ export default function Home() {
       </div>
 
       <div className={styles.grid}>
+        <Link href="/transactions" className={styles.card}>
+          <h2>Transactions →</h2>
+          <p>View, search, and filter your income and expenses.</p>
+        </Link>
+
         <div className={styles.card}>
           <h2>Documentation</h2>
           <p>Learn about Next.js features and API.</p>
